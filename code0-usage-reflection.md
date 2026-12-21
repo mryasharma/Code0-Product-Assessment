@@ -45,3 +45,26 @@ This document is a structured reflection template. Only examples personally perf
 The key lesson to investigate is whether repository onboarding, authentication recovery, and connection diagnostics allow developers to reach Code0's core code-understanding experience without unnecessary interruption.
 
 Do not claim a task was completed or verified unless it was personally performed and the result was observed.
+
+
+## Additional evidence — Codex workspace troubleshooting (separate tool)
+
+The following are authentic prior Codex interactions from the developer's MERN Labour Management System workflow. They are included as supporting context about the developer's experience with AI-assisted engineering tools, **not as Code0 usage examples**.
+
+### Example A — Read-only project analysis attempt
+
+- **Goal:** Ask Codex to inspect the MERN project workspace without changing files.
+- **Prompt used:** “Analyze this MERN project workspace… Do not create, modify or delete any files.”
+- **Observed result:** The developer reported that the Codex app-server connection closed before the analysis could be completed.
+- **Verification status:** The requested project analysis was not completed in that attempt; no successful output is claimed.
+
+### Example B — Workspace access check
+
+- **Goal:** Check whether Codex could access the repository workspace and enumerate visible files.
+- **Prompt used:** “Can you connect to this repository? Confirm whether you can access the project workspace. List the files and folders you can currently see. Do not modify any files.”
+- **Observed result:** Codex reported that workspace access was blocked. Repository access/indexing problems were also observed during the troubleshooting.
+- **Verification status:** The workspace listing was not successfully completed in that attempt; no successful repository analysis is claimed.
+
+### How this evidence is used
+
+These examples show real prompts and reported outcomes from Codex. They must remain clearly labelled as Codex, not Code0. They do not replace the required firsthand Code0 examples. To complete the Code0 portion, add actual Code0 prompts/actions, observed outputs, independent checks, and redacted screenshots after performing those steps in Code0.
